@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { APP_TITLE } from "@/const";
+import RoadmapTimeline from "@/components/RoadmapTimeline";
+import MarketingPlan from "@/components/MarketingPlan";
 import { 
   BarChart3, 
   Building2, 
@@ -14,7 +16,8 @@ import {
   Target, 
   TrendingUp,
   Download,
-  ExternalLink
+  ExternalLink,
+  Clock
 } from "lucide-react";
 import { useEffect, useRef } from "react";
 
@@ -171,6 +174,12 @@ export default function Home() {
               </Button>
               <Button variant="ghost" size="sm" onClick={() => document.getElementById('inside-sales')?.scrollIntoView({ behavior: 'smooth' })}>
                 Inside Sales
+              </Button>
+              <Button variant="ghost" size="sm" onClick={() => document.getElementById('cronograma')?.scrollIntoView({ behavior: 'smooth' })}>
+                Cronograma
+              </Button>
+              <Button variant="ghost" size="sm" onClick={() => document.getElementById('marketing')?.scrollIntoView({ behavior: 'smooth' })}>
+                Marketing
               </Button>
               <Button variant="ghost" size="sm" onClick={() => document.getElementById('estrategias')?.scrollIntoView({ behavior: 'smooth' })}>
                 Estratégias
@@ -497,6 +506,42 @@ export default function Home() {
                   ))}
                 </div>
               </div>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Cronograma de Implementação */}
+        <section id="cronograma" className="scroll-mt-20">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-3 text-3xl text-[#6F2C91]">
+                <Clock className="w-8 h-8" />
+                Cronograma de Implementação Inside Sales
+              </CardTitle>
+              <CardDescription className="text-lg">
+                Roadmap detalhado de 6 meses para estruturação completa da operação
+              </CardDescription>
+            </CardHeader>
+            <CardContent>
+              <RoadmapTimeline />
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Plano de Marketing Digital */}
+        <section id="marketing" className="scroll-mt-20">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-3 text-3xl text-[#6F2C91]">
+                <TrendingUp className="w-8 h-8" />
+                Plano de Marketing Digital
+              </CardTitle>
+              <CardDescription className="text-lg">
+                Estratégia completa para geração de 500 leads qualificados mensais
+              </CardDescription>
+            </CardHeader>
+            <CardContent>
+              <MarketingPlan />
             </CardContent>
           </Card>
         </section>
