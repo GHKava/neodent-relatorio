@@ -4,6 +4,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { APP_TITLE } from "@/const";
 import RoadmapTimeline from "@/components/RoadmapTimeline";
 import MarketingPlan from "@/components/MarketingPlan";
+import TrainingPlan from "@/components/TrainingPlan";
 import { 
   BarChart3, 
   Building2, 
@@ -542,6 +543,24 @@ export default function Home() {
             </CardHeader>
             <CardContent>
               <MarketingPlan />
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Plano de Treinamento */}
+        <section id="treinamento" className="scroll-mt-20">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-3 text-3xl text-[#6F2C91]">
+                <FileText className="w-8 h-8" />
+                Plano de Treinamento Inside Sales
+              </CardTitle>
+              <CardDescription className="text-lg">
+                Programa completo de capacitação em 90 dias para equipe de alta performance
+              </CardDescription>
+            </CardHeader>
+            <CardContent>
+              <TrainingPlan />
             </CardContent>
           </Card>
         </section>
